@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez Aristote, philosophe grec fondateur de la logique et de la science. Biographie, œuvres majeures, grandes idées philosophiques et applications contemporaines.">
+    <title>Aristote – Philosophe de la connaissance et de la mesure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Easter Egg Button (Mobile) -->
+    <button class="easter-egg-btn" id="easter-egg-btn" aria-label="Secret"
+        title="Tripple tap pour un secret">🏛️</button>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Aristote</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#biographie" class="nav-link">Biographie</a>
+                <a href="#oeuvres" class="nav-link">Œuvres</a>
+                <a href="#idees" class="nav-link">Idées</a>
+                <a href="#citations" class="nav-link">Citations</a>
+                <a href="#applications" class="nav-link">Applications</a>
+                <a href="#quiz" class="nav-link">Quiz</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+                <span class="theme-icon sun">☀️</span>
+                <span class="theme-icon moon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Aristote</h1>
+            <p class="hero-subtitle">384 - 322 av. J.-C. • Philosophe de la connaissance et de la mesure</p>
+            <p class="hero-intro">L'un des penseurs les plus influents de l'histoire de l'humanité, Aristote a posé les
+                fondations de la logique, de la métaphysique, de l'éthique et des sciences naturelles. Précepteur
+                d'Alexandre le Grand, fondateur du Lycée, il a écrit sur tous les domaines du savoir : physique,
+                biologie, politique, poétique, rhétorique. Sa quête de
+                vérité et de sagesse continue d'éclairer notre compréhension du monde après plus de 2400 ans.</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Traités écrits</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Espèces décrites</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">2400</span>
+                    <span class="stat-label">Ans d'influence</span>
+                </div>
+            </div>
+            <a href="#biographie" class="btn-primary">Découvrir sa vie</a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Biographie complète -->
+    <section class="section section-light" id="biographie">
+        <div class="container">
+            <h2 class="section-title">Biographie complète</h2>
+            <p class="section-intro">De Stagire à l'éternité : le parcours extraordinaire du philosophe qui a façonné la
+                pensée occidentale pendant plus de deux millénaires.</p>
+
+            <div class="bio-timeline">
+                <article class="bio-card fade-in">
+                    <div class="bio-date">384 - 367 av. J.-C.</div>
+                    <h3>Naissance et formation initiale</h3>
+                    <p><strong>Aristote naît en 384 av. J.-C. à Stagire</strong>, une colonie grecque située sur la
+                        péninsule de Chalcidique, au nord de la Grèce. Cette cité, fondée par des colons d'Andros, fait
+                        partie de la sphère d'influence macédonienne.</p>
+                    <p>Son père, <strong>Nicomaque</strong>, est le médecin personnel et ami du roi Amyntas III de
+                        Macédoine (le grand-père d'Alexandre le Grand). Il appartient à la corporation des Asclépiades,
+                        une confrérie de médecins qui prétendait descendre d'Asclépios, le dieu de la médecine. Cette
+                        tradition médicale familiale influence profondément le jeune Aristote : il hérite d'un goût pour
+                        l'observation minutieuse, la classification et l'analyse empirique des phénomènes naturels.</p>
+                    <p>Sa mère, <strong>Phaestis</strong>, est originaire de Chalcis sur l'île d'Eubée, où Aristote
+                        finira ses jours. Orphelin assez jeune de ses deux parents, il est élevé par son tuteur et
+                        beau-frère, <strong>Proxène d'Atarnée</strong>, qui lui donne une éducation soignée et l'envoie
+                        étudier à Athènes lorsqu'il atteint l'âge de dix-sept ans.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">367 - 347 av. J.-C.</div>
+                    <h3>Vingt ans à l'Académie de Platon</h3>
+                    <p>À dix-sept ans, Aristote rejoint <strong>l'Académie de Platon</strong> à Athènes, le centre
+                        intellectuel le plus prestigieux du monde grec antique. Fondée vers 387 av. J.-C., l'Académie se
+                        situe dans un gymnase consacré au héros Académos, d'où son nom.</p>
+                    <p>Aristote y reste <strong>vingt ans</strong>, d'abord comme élève, puis comme enseignant. Il
+                        devient l'un des disciples les plus brillants de Platon, qui l'aurait surnommé « l'Intelligence
+                        » (ὁ νοῦς) ou « le Lecteur » (ὁ ἀναγνώστης) en raison de sa soif de connaissance et de sa
+                        collection impressionnante de livres — une rareté à l'époque.</p>
+                    <p>Bien que profondément marqué par l'enseignement platonicien, Aristote développe progressivement
+                        ses propres positions philosophiques. Il critique notamment la <strong>théorie des
+                            Idées</strong> de Platon, affirmant que les formes ne sont pas séparées des choses sensibles
+                        mais leur sont immanentes. La célèbre phrase <em>« Amicus Plato, sed magis amica veritas »</em>
+                        (Platon m'est cher, mais la vérité m'est plus chère encore) résume cette fidélité à la vérité
+                        plutôt qu'à une doctrine.</p>
+                    <p>À l'Académie, il rédige ses premiers dialogues (aujourd'hui perdus) dans le style de Platon :
+                        l'<em>Eudème</em>, le <em>Protreptique</em>, et le dialogue <em>Sur la Philosophie</em>.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">347 - 343 av. J.-C.</div>
+                    <h3>Voyages et recherches en Asie Mineure</h3>
+                    <p>Après la mort de Platon en 347 av. J.-C., Aristote quitte l'Académie. La direction de l'école
+                        revient à <strong>Speusippe</strong>, le neveu de Platon, ce qui déçoit peut-être Aristote. De
+                        plus, le climat anti-macédonien à Athènes le rend vulnérable.</p>
+                    <p>Il se rend d'abord à <strong>Atarnée</strong>, en Mysie (actuelle Turquie), invité par le tyran
+                        <strong>Hermias</strong>, ancien condisciple à l'Académie. Aristote y fonde une école et épouse
+                        <strong>Pythias</strong>, la nièce et fille adoptive d'Hermias. De cette union naît une fille,
+                        également nommée Pythias.</p>
+                    <p>Après l'assassinat d'Hermias par les Perses en 345 av. J.-C., Aristote se réfugie à
+                        <strong>Mytilène</strong>, sur l'île de Lesbos. C'est là qu'il mène ses premières recherches
+                        biologiques systématiques, observant la faune marine et terrestre locale. Il y rencontre
+                        <strong>Théophraste</strong>, originaire de Lesbos, qui deviendra son successeur à la tête du
+                        Lycée.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">343 - 340 av. J.-C.</div>
+                    <h3>Précepteur d'Alexandre le Grand</h3>
+                    <p>En 343 av. J.-C., le roi <strong>Philippe II de Macédoine</strong> invite Aristote à la cour de
+                        Pella pour éduquer son fils de treize ans, le futur <strong>Alexandre le Grand</strong>.
+                        Philippe choisit Aristote en raison de sa renommée intellectuelle et des liens familiaux entre
+                        les deux familles.</p>
+                    <p>Pendant <strong>trois ans</strong>, Aristote enseigne à Alexandre dans le <strong>Nymphaion de
+                            Miéza</strong>, un lieu retiré propice à l'étude. Il lui transmet les classiques grecs,
+                        notamment Homère (Alexandre dormira avec l'Iliade sous son oreiller toute sa vie), la
+                        philosophie, la médecine, la géographie et les sciences naturelles.</p>
+                    <p>Cette relation marque profondément les deux hommes. Alexandre financera plus tard les recherches
+                        d'Aristote et lui enverra des spécimens botaniques et zoologiques de ses conquêtes. On dit que
+                        des milliers de collecteurs accompagnaient les armées d'Alexandre pour récolter des données pour
+                        Aristote.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">335 - 323 av. J.-C.</div>
+                    <h3>Fondation et direction du Lycée</h3>
+                    <p>De retour à Athènes en 335 av. J.-C., protégé par la puissance macédonienne, Aristote fonde sa
+                        propre école : le <strong>Lycée</strong>, situé dans un gymnase près du temple d'<strong>Apollon
+                            Lycien</strong>. L'école est également connue sous le nom de <strong>Peripatos</strong> («
+                        promenade »), car Aristote enseignait en marchant dans les allées ombragées.</p>
+                    <p>Le Lycée devient un <strong>centre de recherche encyclopédique</strong> sans précédent. Aristote
+                        organise des études systématiques dans tous les domaines du savoir : logique, physique,
+                        biologie, psychologie, éthique, politique, rhétorique. Il constitue la première grande
+                        bibliothèque de l'Antiquité et rassemble des collections de cartes, de constitutions (il en
+                        aurait étudié 158), et de spécimens naturels.</p>
+                    <p>C'est durant cette période qu'Aristote rédige la majeure partie de ses <strong>traités
+                            ésotériques</strong> — les œuvres destinées aux élèves du Lycée. Après la mort de Pythias,
+                        Aristote vit avec <strong>Herpyllis de Stagire</strong>, dont il a un fils,
+                        <strong>Nicomaque</strong>, à qui il dédiera son traité d'éthique le plus célèbre.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">323 - 322 av. J.-C.</div>
+                    <h3>Exil et mort à Chalcis</h3>
+                    <p>La mort d'Alexandre le Grand en juin 323 av. J.-C. à Babylone déclenche une vague
+                        <strong>anti-macédonienne</strong> à Athènes. Aristote, en raison de ses liens avec la cour de
+                        Macédoine, est accusé d'<strong>impiété</strong> (asebeia) — le même chef d'accusation qui avait
+                        condamné Socrate.</p>
+                    <p>Refusant d'attendre son procès, Aristote fuit à <strong>Chalcis</strong>, sur l'île d'Eubée, dans
+                        une propriété héritée de sa mère. Il aurait déclaré partir pour empêcher les Athéniens de <em>«
+                            pécher une seconde fois contre la philosophie »</em>, allusion claire au sort de Socrate.
+                    </p>
+                    <p>Aristote meurt quelques mois plus tard, en <strong>322 av. J.-C.</strong>, à l'âge de
+                        soixante-deux ans. Dans son testament, il affranchit plusieurs de ses esclaves, pourvoit
+                        généreusement à l'entretien d'Herpyllis et de son fils.</p>
+                </article>
+
+                <article class="bio-card fade-in">
+                    <div class="bio-date">Héritage</div>
+                    <h3>Une influence de plus de 2000 ans</h3>
+                    <p><strong>Théophraste</strong> succède à Aristote à la tête du Lycée et préserve ses écrits. Les
+                        manuscrits aristotéliciens sont redécouverts et édités par <strong>Andronicos de Rhodes</strong>
+                        au Ier siècle av. J.-C.</p>
+                    <p>L'influence d'Aristote sur la pensée occidentale est <strong>sans équivalent</strong>. Pendant
+                        l'Antiquité tardive, le Moyen Âge et la Renaissance, il est simplement appelé « le Philosophe ».
+                        Les philosophes arabes (Al-Farabi, Avicenne, Averroès) et juifs (Maïmonide) le commentent et le
+                        transmettent à l'Occident latin.</p>
+                    <p>Au XIIIe siècle, <strong>Thomas d'Aquin</strong> réalise la synthèse entre l'aristotélisme et la
+                        théologie chrétienne. Aujourd'hui encore, les concepts aristotéliciens structurent nos façons de
+                        penser : les catégories logiques, la distinction acte/puissance, le juste milieu en éthique, et
+                        la notion de bonheur comme réalisation de soi.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Œuvres majeures -->
+    <section class="section section-beige" id="oeuvres">
+        <div class="container">
+            <h2 class="section-title">Œuvres majeures</h2>
+            <p class="section-intro">Une œuvre encyclopédique couvrant tous les domaines du savoir antique.</p>
+
+            <div class="works-grid">
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/organon.png" alt="L'Organon - Logique aristotélicienne">
+                    </div>
+                    <div class="work-content">
+                        <h3>L'Organon</h3>
+                        <p class="work-subtitle">La naissance de la logique</p>
+                        <p>Ensemble de six traités fondant la logique formelle. Aristote y développe la théorie du
+                            syllogisme, les catégories de l'être et les principes du raisonnement valide.</p>
+                    </div>
+                </article>
+
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/biology.png" alt="Sciences naturelles">
+                    </div>
+                    <div class="work-content">
+                        <h3>Œuvres scientifiques</h3>
+                        <p class="work-subtitle">L'observation du vivant</p>
+                        <p>Dans l'<em>Histoire des animaux</em>, les <em>Parties des animaux</em> et la <em>Génération
+                                des animaux</em>, Aristote classe et décrit plus de 500 espèces.</p>
+                    </div>
+                </article>
+
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/metaphysics.png" alt="La Métaphysique">
+                    </div>
+                    <div class="work-content">
+                        <h3>La Métaphysique</h3>
+                        <p class="work-subtitle">L'être en tant qu'être</p>
+                        <p>Aristote y explore les questions fondamentales : qu'est-ce que l'être ? quelles sont les
+                            causes premières ? Il développe sa théorie de la substance et des quatre causes.</p>
+                    </div>
+                </article>
+
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/ethics.png" alt="Éthique à Nicomaque">
+                    </div>
+                    <div class="work-content">
+                        <h3>Éthique à Nicomaque</h3>
+                        <p class="work-subtitle">Le bonheur et la vertu</p>
+                        <p>Traité fondamental d'éthique dédié à son fils Nicomaque. Aristote y définit le bonheur
+                            (<em>eudaimonia</em>) comme l'activité de l'âme conforme à la vertu.</p>
+                    </div>
+                </article>
+
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/politics.png" alt="La Politique">
+                    </div>
+                    <div class="work-content">
+                        <h3>La Politique</h3>
+                        <p class="work-subtitle">L'homme, animal politique</p>
+                        <p>Aristote analyse les différentes formes de gouvernement, définit la citoyenneté et réfléchit
+                            à la meilleure organisation de la cité.</p>
+                    </div>
+                </article>
+
+                <article class="work-card fade-in" data-focusable>
+                    <div class="work-image">
+                        <img src="assets/politics.png" alt="La Poétique">
+                    </div>
+                    <div class="work-content">
+                        <h3>La Poétique</h3>
+                        <p class="work-subtitle">L'art et la représentation</p>
+                        <p>Premier traité systématique sur l'art dramatique. Aristote y analyse la tragédie et définit
+                            la
+                            catharsis (purification des passions).</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grandes idées philosophiques -->
+    <section class="section section-light" id="idees">
+        <div class="container">
+            <h2 class="section-title">Grandes idées philosophiques</h2>
+            <p class="section-intro">Les concepts fondamentaux qui ont façonné la pensée occidentale.</p>
+
+            <div class="ideas-grid">
+                <article class="idea-card fade-in" data-focusable>
+                    <div class="idea-header">
+                        <span class="idea-number">01</span>
+                        <h3>Le juste milieu</h3>
+                    </div>
+                    <p>La vertu est un équilibre entre deux extrêmes. Le courage se situe entre la lâcheté et la
+                        témérité, la générosité entre l'avarice et la prodigalité.</p>
+                    <p class="idea-example"><strong>Exemple :</strong> Manger sainement, c'est éviter tant l'excès que
+                        la privation excessive.</p>
+                </article>
+
+                <article class="idea-card fade-in" data-focusable>
+                    <div class="idea-header">
+                        <span class="idea-number">02</span>
+                        <h3>Le bonheur comme activité de l'âme</h3>
+                    </div>
+                    <p>Le bonheur (<em>eudaimonia</em>) n'est pas un état passif de plaisir, mais l'exercice actif de
+                        nos facultés les plus élevées conformément à l'excellence.</p>
+                    <p class="idea-example"><strong>Principe :</strong> Le bonheur se construit par l'action vertueuse,
+                        jour après jour.</p>
+                </article>
+
+                <article class="idea-card fade-in" data-focusable>
+                    <div class="idea-header">
+                        <span class="idea-number">03</span>
+                        <h3>L'homme comme animal politique</h3>
+                    </div>
+                    <p>L'être humain est par nature un être social (<em>zoon politikon</em>). Seul parmi les animaux, il
+                        possède le langage (<em>logos</em>) qui permet de discuter du juste et de l'injuste.</p>
+                    <p class="idea-example"><strong>Conséquence :</strong> La participation à la vie de la cité est
+                        essentielle à l'épanouissement humain.</p>
+                </article>
+
+                <article class="idea-card fade-in" data-focusable>
+                    <div class="idea-header">
+                        <span class="idea-number">04</span>
+                        <h3>La science fondée sur l'observation</h3>
+                    </div>
+                    <p>Contrairement à Platon qui cherche la vérité dans les Idées abstraites, Aristote part de
+                        l'observation des phénomènes sensibles. Cette méthode empirique annonce la démarche scientifique
+                        moderne.</p>
+                    <p class="idea-example"><strong>Méthode :</strong> Observer d'abord, théoriser ensuite.</p>
+                </article>
+
+                <article class="idea-card fade-in" data-focusable>
+                    <div class="idea-header">
+                        <span class="idea-number">05</span>
+                        <h3>La théorie des quatre causes</h3>
+                    </div>
+                    <p>Pour comprendre pleinement quelque chose, il faut identifier quatre types de causes :</p>
+                    <ul class="idea-list">
+                        <li><strong>Cause matérielle :</strong> de quoi c'est fait (le bronze de la statue)</li>
+                        <li><strong>Cause formelle :</strong> ce que c'est (la forme de la statue)</li>
+                        <li><strong>Cause efficiente :</strong> qui l'a fait (le sculpteur)</li>
+                        <li><strong>Cause finale :</strong> pour quoi c'est fait (honorer un dieu)</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Citations -->
+    <section class="section section-dark" id="citations">
+        <div class="container">
+            <h2 class="section-title section-title-light">Citations expliquées</h2>
+            <p class="section-intro section-intro-light">Les paroles d'Aristote qui résonnent encore aujourd'hui.</p>
+
+            <div class="quotes-grid">
+                <article class="quote-card fade-in" data-focusable>
+                    <blockquote>« Le juste milieu est le meilleur. »</blockquote>
+                    <p class="quote-explanation">La sagesse réside dans l'équilibre. Aristote nous invite à éviter les
+                        extrêmes en toute chose : dans nos émotions, nos actions et nos jugements.</p>
+                </article>
+
+                <article class="quote-card fade-in" data-focusable>
+                    <blockquote>« L'homme est un animal politique. »</blockquote>
+                    <p class="quote-explanation">Nous sommes faits pour vivre ensemble. Notre humanité s'épanouit dans
+                        la relation aux autres, dans le dialogue et la coopération.</p>
+                </article>
+
+                <article class="quote-card fade-in" data-focusable>
+                    <blockquote>« Tous les hommes désirent naturellement savoir. »</blockquote>
+                    <p class="quote-explanation">La curiosité est inscrite dans notre être. Cette soif de connaissance,
+                        qui commence par l'émerveillement, est ce qui nous distingue et nous élève.</p>
+                </article>
+
+                <article class="quote-card fade-in" data-focusable>
+                    <blockquote>« Le bonheur est une activité de l'âme conforme à la vertu. »</blockquote>
+                    <p class="quote-explanation">Le bonheur n'est pas donné, il se construit. C'est dans l'exercice
+                        quotidien de nos meilleures qualités que nous trouvons un épanouissement durable.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications contemporaines -->
+    <section class="section section-light" id="applications">
+        <div class="container">
+            <h2 class="section-title">Applications contemporaines</h2>
+            <p class="section-intro">La pensée aristotélicienne reste vivante dans notre monde actuel.</p>
+
+            <div class="apps-grid">
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">⚖️</span>
+                    <h3>Éthique des affaires</h3>
+                    <p>Le concept de « vertu d'entreprise » s'inspire directement de l'éthique aristotélicienne. Les
+                        entreprises cherchent à incarner des valeurs morales dans leurs pratiques.</p>
+                </article>
+
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">🧠</span>
+                    <h3>Intelligence artificielle</h3>
+                    <p>La logique formelle d'Aristote est à la base des systèmes experts et du raisonnement
+                        automatisé. Les catégories aristotéliciennes structurent encore les ontologies informatiques.
+                    </p>
+                </article>
+
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">🏛️</span>
+                    <h3>Théorie politique</h3>
+                    <p>Les débats contemporains sur la démocratie, la citoyenneté et le bien commun reprennent les
+                        analyses de la <em>Politique</em>. Le républicanisme moderne doit beaucoup à Aristote.</p>
+                </article>
+
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">🎭</span>
+                    <h3>Dramaturgie et cinéma</h3>
+                    <p>Les règles de la <em>Poétique</em> — unité d'action, reconnaissance, catharsis — guident encore
+                        scénaristes et metteurs en scène. Le « voyage du héros » leur doit beaucoup.</p>
+                </article>
+
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">🌱</span>
+                    <h3>Développement personnel</h3>
+                    <p>Le concept d'<em>eudaimonia</em> inspire les approches modernes du bien-être et de
+                        l'épanouissement.
+                        La psychologie positive redécouvre la sagesse aristotélicienne.</p>
+                </article>
+
+                <article class="app-card fade-in" data-focusable>
+                    <span class="app-icon">🔬</span>
+                    <h3>Méthode scientifique</h3>
+                    <p>L'approche empirique d'Aristote — observer, classer, analyser — reste le fondement de la
+                        démarche scientifique et de l'épistémologie contemporaine.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="section section-dark" id="quiz">
+        <div class="container">
+            <h2 class="section-title section-title-light">Quiz : Connaissez-vous Aristote ?</h2>
+            <p class="section-intro section-intro-light">Testez vos connaissances avec 10 questions aléatoires parmi 50.
+            </p>
+
+            <div class="quiz-container">
+                <div class="quiz-start" id="quiz-start">
+                    <div class="quiz-start-content">
+                        <span class="quiz-start-icon">🏛️</span>
+                        <h3>Prêt à tester vos connaissances ?</h3>
+                        <p>10 questions tirées au hasard parmi 50 questions sur la vie, l'œuvre et la philosophie
+                            d'Aristote.</p>
+                        <button class="btn-primary" id="start-quiz">Commencer le quiz</button>
+                    </div>
+                </div>
+
+                <div class="quiz-game" id="quiz-game" style="display: none;">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar">
+                            <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                        </div>
+                        <span class="quiz-progress-text" id="quiz-progress-text">Question 1/10</span>
+                    </div>
+                    <div class="quiz-question-container">
+                        <p class="quiz-question" id="quiz-question"></p>
+                        <div class="quiz-answers" id="quiz-answers"></div>
+                        <div class="quiz-feedback" id="quiz-feedback"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-results" id="quiz-results" style="display: none;">
+                    <div class="quiz-results-content">
+                        <div class="quiz-score-circle">
+                            <span class="quiz-score" id="quiz-score">0</span>
+                            <span class="quiz-score-label">/10</span>
+                        </div>
+                        <h3 id="quiz-result-message">Résultat</h3>
+                        <p id="quiz-result-description">Description du résultat</p>
+                        <button class="btn-primary" id="restart-quiz">Rejouer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="section section-beige" id="conclusion">
+        <div class="container">
+            <h2 class="section-title">L'éternité d'Aristote</h2>
+            <div class="conclusion-content">
+                <p class="conclusion-lead">Plus de deux millénaires après sa mort, Aristote demeure l'un des penseurs
+                    les plus étudiés et les plus influents de l'histoire de l'humanité.</p>
+                <p>Sa volonté d'embrasser la totalité du savoir, sa méthode rigoureuse et son attention aux faits
+                    concrets ont posé les fondations de nombreuses disciplines : logique, biologie, éthique, politique,
+                    esthétique, physique. Chaque fois que nous classons, que nous analysons les causes d'un phénomène,
+                    que nous cherchons le juste équilibre, nous marchons dans les pas du Stagirite.</p>
+                <p>Son invitation à chercher le bonheur dans l'exercice de nos meilleures capacités, sa vision de
+                    l'homme comme être naturellement social et politique, sa confiance dans la raison humaine pour
+                    accéder à la vérité : autant de messages qui résonnent encore avec force dans notre monde
+                    contemporain.</p>
+                <div class="conclusion-final">
+                    <p><em>« Nous sommes ce que nous faisons de manière répétée. L'excellence n'est donc pas un acte,
+                            mais une habitude. »</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <nav class="footer-nav">
+                        <a href="#hero">Accueil</a>
+                        <a href="#biographie">Biographie</a>
+                        <a href="#oeuvres">Œuvres</a>
+                        <a href="#idees">Idées</a>
+                        <a href="#citations">Citations</a>
+                        <a href="#applications">Applications</a>
+                    </nav>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Crédits</h4>
+                    <p>Images : Domaine public, collections de musées</p>
+                    <p>Typographies : Google Fonts (Playfair Display, Inter)</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Mentions légales</h4>
+                    <p>Site à vocation éducative</p>
+                    <p>Contenu libre de droits pour usage non commercial</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 – Site créé à des fins éducatives</p>
+                <p class="footer-creator">Réalisé avec passion pour la philosophie</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Focus Mode -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
